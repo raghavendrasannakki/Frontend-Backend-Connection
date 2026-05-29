@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chocolate Brands Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f8f4f0;
+    }
+
+    header{
+      background:#5d2c04;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    nav{
+      background:#8b4513;
+      padding:10px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      margin:0 15px;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      text-decoration:underline;
+    }
+
+    .container{
+      padding:20px;
+    }
+
+    h2{
+      color:#5d2c04;
+      margin-bottom:10px;
+    }
+
+    .card-box{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+      gap:15px;
+    }
+
+    .card{
+      background:white;
+      padding:15px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card h3{
+      color:#8b4513;
+      margin-bottom:5px;
+    }
+
+    footer{
+      background:#5d2c04;
+      color:white;
+      text-align:center;
+      padding:10px;
+      margin-top:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🍫 Chocolate Brands Project</h1>
+  <p>Mini Project using HTML & CSS</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#brands">Brands</a>
+  <a href="#types">Types</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+  <section id="about">
+    <h2>About Chocolate</h2>
+    <p>
+      Chocolate is a sweet food made from cocoa beans. It is loved by people of all ages.
+      Different brands produce chocolates in various flavors and styles.
+    </p>
+  </section>
+
+  <br>
+
+  <section id="brands">
+    <h2>Popular Chocolate Brands</h2>
+
+    <div class="card-box">
+
+      <div class="card">
+        <h3>Cadbury</h3>
+        <p>Famous for Dairy Milk, Silk, 5 Star, Perk.</p>
+        <p><b>Country:</b> UK / India</p>
+      </div>
+
+      <div class="card">
+        <h3>Nestlé</h3>
+        <p>Famous for KitKat, Munch, Milkybar.</p>
+        <p><b>Country:</b> Switzerland</p>
+      </div>
+
+      <div class="card">
+        <h3>Ferrero</h3>
+        <p>Famous for Ferrero Rocher, Kinder Joy.</p>
+        <p><b>Country:</b> Italy</p>
+      </div>
+
+      <div class="card">
+        <h3>Amul</h3>
+        <p>Famous for Dark Chocolate, Milk Chocolate.</p>
+        <p><b>Country:</b> India</p>
+      </div>
+
+      <div class="card">
+        <h3>Mars</h3>
+        <p>Famous for Snickers, Galaxy, Bounty.</p>
+        <p><b>Country:</b> USA</p>
+      </div>
+
+    </div>
+  </section>
+
+  <br>
+
+  <section id="types">
+    <h2>Types of Chocolates</h2>
+    <ul>
+      <li>Milk Chocolate</li>
+      <li>Dark Chocolate</li>
+      <li>White Chocolate</li>
+      <li>Nut Chocolate</li>
+      <li>Fruit Chocolate</li>
+    </ul>
+  </section>
+
+  <br>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: chocolateproject@gmail.com</p>
+    <p>Phone: +91 9876543210</p>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 Chocolate Brand Mini Project | Designed by Student</p>
+</footer>
+
+</body>
+</html>
